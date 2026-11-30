@@ -1,9 +1,9 @@
 {
   "meta": {
     "name": "Company Loans Current Snapshot",
-    "updatedAt": "2026-11-28T13:00:52+07:00",
+    "updatedAt": "2026-11-30T09:15:56+07:00",
     "hasHistory": false,
-    "source": "Google Sheets live export 2026-11-28T06:00:03.660Z",
+    "source": "Google Sheets live export 2026-11-30T02:14:54.666Z",
     "abbreviationDefinitions": {
       "BIDV TN": "BIDV chi nhánh Thống Nhất",
       "BIDV TS": "BIDV chi nhánh Trường Sơn",
@@ -17,12 +17,15 @@
     },
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-11-28T06:00:03.660Z",
+      "generatedAt": "2026-11-30T02:14:54.666Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
-        "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ"
+        "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
+        "1x4Z5HIBqSI-9fIb9Z32vLc_L8Offea7aY6UU-ftC_6A",
+        "1n8p4pyZDg2e1w2nViNTwkBCcOtfas7NQzRtZ71tQhM4",
+        "1rT7HkZcvLkNBg1KMbeIaEqmWz6J1RT-ALM_Tpu-GrxE"
       ],
-      "sheets": "Loan-BIDV (gid 1186104758) / Loan-SC (gid 2025947730) / Dashboard-fix (gid 1112915361)",
+      "sheets": "Loan-BIDV (gid 1186104758) / Loan-SC (gid 2025947730) / Dashboard-fix (gid 1112915361) / Crypto Assets (gid 1601120065) / Balance file · Balance (gid 2035452406) / Balance file · Crypto (gid 4545118) / Balance file · Individuals (gid 0) / Balance file · Vihali (gid 1070912545) / Balance file · Vixion (gid 1829766912) / Balance file · Beyond Atoms (gid 593536246) / Payment & Fund Request · PR (Vihali)-2026 (gid 405119343) / Payment & Fund Request · FR (1102 Group)-2026 (gid 1686054692) / Payment & Fund Request · PR(Beyond Atoms) (gid 1623707887) / Treasury Individuals_VND · NPV comparison (mua USDT) (gid 1056104597)",
       "rule": "Always refresh via scripts/fetch_treasury_online_data.mjs before building a new monthly plan; do not use a prior tmp export or hand-edited JSON as source."
     }
   },
@@ -50,7 +53,7 @@
       "maturityDate": "2026-12-11",
       "interestRate": 7.8,
       "principalOutstanding": 577298941,
-      "projectedSettlement": 581493453,
+      "projectedSettlement": 581740189,
       "notes": "Khế ước active."
     },
     {
@@ -93,8 +96,8 @@
       "interestRate": 7.06,
       "pledgedAccount": "HĐ TGCKH 04-2024/HĐTG",
       "principalOutstanding": 4945475635,
-      "interestPayable": 134551646,
-      "projectedSettlement": 5080027281,
+      "interestPayable": 142466448,
+      "projectedSettlement": 5087942083,
       "availableLimit": 4524365,
       "notes": "Khoản thấu chi TS hiện hữu; hạn mức còn lại lấy theo cột C Hạn mức của sheet Loan-BIDV.",
       "collateralGroupName": "Sổ công ty VIHALI BIDV",
@@ -119,8 +122,8 @@
       "interestRate": 8.2,
       "pledgedAccount": "-",
       "principalOutstanding": 8615439380,
-      "interestPayable": 65807794,
-      "projectedSettlement": 8681247174,
+      "interestPayable": 69678841,
+      "projectedSettlement": 8685118221,
       "availableLimit": 8184560620,
       "notes": "Khoản thấu chi mới tại BIDV TN; đang còn dư nợ và còn hạn mức chưa giải ngân.",
       "collateralGroupName": "Sổ cá nhân BIDV của Hồ Thị Yến Nhi",
@@ -145,8 +148,8 @@
       "interestRate": 7.1,
       "pledgedAccount": "HĐ TGCKH 05-2024/HĐTG",
       "principalOutstanding": 4597224058,
-      "interestPayable": 68578181,
-      "projectedSettlement": 8173540341,
+      "interestPayable": 72612192,
+      "projectedSettlement": 8177574352,
       "availableLimit": 2775942,
       "notes": "Khoản thấu chi TS có dư nợ; hạn mức còn lại lấy theo cột C Hạn mức của sheet Loan-BIDV.",
       "collateralGroupName": "Sổ công ty VIHALI BIDV",
@@ -197,8 +200,8 @@
       "interestRate": 8.3,
       "pledgedAccount": "810004228033",
       "principalOutstanding": 6049615491,
-      "interestPayable": 46772644,
-      "projectedSettlement": 6096388135,
+      "interestPayable": 49523976,
+      "projectedSettlement": 6099139467,
       "availableLimit": 2609047798,
       "notes": "Khoản thấu chi còn hiệu lực, hiện chưa có dư nợ.",
       "branchCode": "TN",
@@ -250,8 +253,8 @@
       "maturityDate": "2026-12-11",
       "interestRate": 7.8,
       "principalOutstanding": 577298941,
-      "interestPayable": 4194512,
-      "projectedSettlement": 581493453,
+      "interestPayable": 4441248,
+      "projectedSettlement": 581740189,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -271,8 +274,8 @@
       "interestRate": 8.4,
       "pledgedAccount": "",
       "principalOutstanding": 654314855,
-      "interestPayable": 5119790,
-      "projectedSettlement": 659434645,
+      "interestPayable": 5420954,
+      "projectedSettlement": 659735809,
       "notes": "Kh? ??c active theo live export 30/09/2026.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -291,8 +294,8 @@
       "maturityDate": "2027-04-15",
       "interestRate": 8.4,
       "principalOutstanding": 470135033,
-      "interestPayable": 3678646,
-      "projectedSettlement": 473813679,
+      "interestPayable": 3895037,
+      "projectedSettlement": 474030070,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -311,8 +314,8 @@
       "maturityDate": "2027-04-23",
       "interestRate": 8.4,
       "principalOutstanding": 39665600,
-      "interestPayable": 310370,
-      "projectedSettlement": 39975970,
+      "interestPayable": 328627,
+      "projectedSettlement": 39994227,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -331,8 +334,8 @@
       "maturityDate": "2027-05-05",
       "interestRate": 8.4,
       "principalOutstanding": 60865140,
-      "interestPayable": 476249,
-      "projectedSettlement": 61341389,
+      "interestPayable": 504264,
+      "projectedSettlement": 61369404,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [

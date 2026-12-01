@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T06:00:59.415Z",
+ "generatedAt": "2026-12-01T06:00:58.237Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1428,6 +1428,51 @@
      "label": "Lương, BH, thuế TNCN",
      "payee": "Vihali",
      "amount": 166441605
+    },
+    {
+     "date": "2026-11-30",
+     "source": "BIDV TC",
+     "cat": "opex",
+     "key": null,
+     "label": "Photocopy",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 495000
+    },
+    {
+     "date": "2026-11-30",
+     "source": "BIDV TC",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 1774400
+    },
+    {
+     "date": "2026-11-30",
+     "source": "BIDV TC",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 546400
+    },
+    {
+     "date": "2026-11-30",
+     "source": "BIDV TC",
+     "cat": "opex",
+     "key": null,
+     "label": "Others",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 540000
+    },
+    {
+     "date": "2026-11-30",
+     "source": "BIDV TC",
+     "cat": "opex",
+     "key": null,
+     "label": "Tax expenses (CIT, business tax…)",
+     "payee": "Chi cục thuế",
+     "amount": 10933396
     }
    ],
    "personal": [
@@ -1614,6 +1659,14 @@
    "closing": {
     "odAvailable": 10800908725,
     "asOf": "2026-11-30"
+   }
+  },
+  "2026-12": {
+   "vihali": [],
+   "personal": [],
+   "closing": {
+    "odAvailable": 10797552925,
+    "asOf": "2026-12-01"
    }
   }
  }

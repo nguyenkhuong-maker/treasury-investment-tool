@@ -1,0 +1,239 @@
+{
+  "month": "2026-12",
+  "version": "Draft 1",
+  "updatedAt": "2026-12-02T05:05:00.000Z",
+  "updatedBy": "nguyen.khuong@atherlabs.com (Claude nhập theo chốt 02/12)",
+  "opening": {
+    "vihali": 10797552925,
+    "personal": 923184707,
+    "vihaliNote": "HM thấu chi BIDV khả dụng thực tế cuối ngày 30/11/2026 (anh Nguyên xác nhận 30/11): số sheet 09:15 là 10,800,908,725, chiều 30/11 phát sinh thêm 3,355,800",
+    "personalNote": "Chỉ tính VPB 09388885678 (c.Thảo giữ hộ DOPA) 117,069,645 + VPB 543033162 (a.Tín) 806,115,062 theo dashboard 30/11. Không tính BVB/ACB/SC/BIDV lẻ."
+  },
+  "carry": [],
+  "recurring": [
+    {
+      "id": "r1",
+      "label": "Opex DOPA (gồm thẻ Visa BIDV 4639)",
+      "entity": "personal",
+      "dir": "out",
+      "day": 20,
+      "amount": 500000000,
+      "seen": "Anh Nguyên 02/12: tổng 500 tr ngày 20 hằng tháng",
+      "on": true
+    },
+    {
+      "id": "r2",
+      "label": "Opex Beyond Atoms (điều tiền theo KHNQ)",
+      "entity": "personal",
+      "dir": "out",
+      "day": 20,
+      "amount": 250000000,
+      "seen": "Anh Nguyên 02/12: giảm còn 250 tr · ngày 20 giả định",
+      "on": true
+    },
+    {
+      "id": "r4",
+      "label": "Lương nhân viên DOPA",
+      "entity": "personal",
+      "dir": "out",
+      "day": 25,
+      "amount": 1006200000,
+      "seen": "= 39,000 USDT × 25,800",
+      "on": true
+    },
+    {
+      "id": "r5",
+      "label": "Opex Vihali đi bằng thấu chi",
+      "entity": "vihali",
+      "dir": "out",
+      "day": 18,
+      "amount": 100000000,
+      "seen": "T10 271 tr, T11 ~67 tr (BIDV TC)",
+      "on": true
+    }
+  ],
+  "adhoc": [
+    {
+      "id": "a3",
+      "date": "2026-12-23",
+      "entity": "personal",
+      "dir": "in",
+      "label": "Bán 39,000 USDT DOPA · trả lương DOPA T12",
+      "amount": 1006200000,
+      "source": "adhoc",
+      "note": "Anh Nguyên 02/12: lương DOPA T12 cash cần bán 39,000 USDT · giá tạm tính 25,800 VND/USDT sau phí; số thực theo giá bán"
+    }
+  ],
+  "openingDetail": {
+    "companyAsOf": "2026-11-30T09:15:56+07:00",
+    "personalAsOf": "2026-11-30T09:15:56+07:00",
+    "odLimit": 10797552925,
+    "odTn": 10790252618,
+    "odTs": 7300307,
+    "bidvVldLimit": 3197720431,
+    "scLimit": 1239135707,
+    "deposits": [
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "BIDV-TN",
+        "code": "810004228033",
+        "principal": 8658663289,
+        "rate": 8,
+        "due": "2027-04-28",
+        "pledged": true,
+        "settle": 9351356352
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "BIDV-TN",
+        "code": "818016673105",
+        "principal": 16800000000,
+        "rate": 8.2,
+        "due": "2027-04-08",
+        "pledged": true,
+        "settle": 18177600000
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "BIDV-TN",
+        "code": "819017973477",
+        "principal": 8280000000,
+        "rate": 8,
+        "due": "2027-06-09",
+        "pledged": true,
+        "settle": 8942400000
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "BIDV-TN",
+        "code": "817018585429",
+        "principal": 3000000000,
+        "rate": 8,
+        "due": "2027-07-06",
+        "pledged": true,
+        "settle": 3240000000
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "BIDV-TN",
+        "code": "818020135596",
+        "principal": 2500000000,
+        "rate": 8,
+        "due": "2027-09-10",
+        "pledged": true,
+        "settle": 2700000000
+      },
+      {
+        "owner": "Đặng Thu Thảo",
+        "bank": "BIDV-TN",
+        "code": "8838888558",
+        "principal": 994610,
+        "rate": null,
+        "due": null,
+        "pledged": false,
+        "settle": 994610
+      },
+      {
+        "owner": "Nguyễn Trung Tín",
+        "bank": "NCB-SGN",
+        "code": "LD2621148083",
+        "principal": 7250000000,
+        "rate": 9.3,
+        "due": "2027-01-30",
+        "pledged": false,
+        "settle": 7589895890
+      },
+      {
+        "owner": "Nguyễn Trung Tín",
+        "bank": "NCB-SGN",
+        "code": "LD2622463083",
+        "principal": 14235000000,
+        "rate": 9.5,
+        "due": "2027-02-12",
+        "pledged": false,
+        "settle": 14916720000
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "SC-HCM",
+        "code": "44-1470100-04",
+        "principal": 12688088160,
+        "rate": 8,
+        "due": "2027-04-15",
+        "pledged": true,
+        "settle": 13703135213
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "SC-HCM",
+        "code": "44-1470100-06",
+        "principal": 9544500000,
+        "rate": 8.2,
+        "due": "2027-09-25",
+        "pledged": true,
+        "settle": 10327149000
+      },
+      {
+        "owner": "Hồ Thị Yến Nhi",
+        "bank": "SC-HCM",
+        "code": "SC-HCM-Hồ Thị Yến Nhi-2940000000",
+        "principal": 2940000000,
+        "rate": 8,
+        "due": "2027-07-07",
+        "pledged": true,
+        "settle": 3175200000
+      },
+      {
+        "owner": "Đặng Thu Thảo",
+        "bank": "SC-HCM",
+        "code": "99441890299",
+        "principal": 1000000,
+        "rate": null,
+        "due": null,
+        "pledged": false,
+        "settle": 1000000
+      },
+      {
+        "owner": "Đặng Thu Thảo",
+        "bank": "VPB-PL",
+        "code": "09388885678",
+        "principal": 117069645,
+        "rate": null,
+        "due": null,
+        "pledged": false,
+        "settle": 117069645
+      },
+      {
+        "owner": "Nguyễn Trung Tín",
+        "bank": "VPB-PL",
+        "code": "543033162",
+        "principal": 806115062,
+        "rate": null,
+        "due": null,
+        "pledged": false,
+        "settle": 806115062
+      },
+      {
+        "owner": "Đặng Thu Thảo",
+        "bank": "BVB-NSG",
+        "code": "09388885678",
+        "principal": 111439728,
+        "rate": null,
+        "due": null,
+        "pledged": false,
+        "settle": 111439728
+      },
+      {
+        "owner": "Đặng Thu Thảo",
+        "bank": "ACB-CVL",
+        "code": "37472217",
+        "principal": 1000000,
+        "rate": null,
+        "due": null,
+        "pledged": false,
+        "settle": 1000000
+      }
+    ],
+    "personalLoans": 0
+  }
+}

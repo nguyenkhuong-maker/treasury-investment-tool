@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "version": "Draft 1",
-  "updatedAt": "2026-12-02T05:03:59.263Z",
+  "updatedAt": "2026-12-02T05:04:11.052Z",
   "updatedBy": "nguyen.khuong@atherlabs.com",
   "opening": {
     "vihali": 10797552925,
@@ -237,7 +237,7 @@
     "personalLoans": 0
   },
   "snapshot": {
-    "savedAt": "2026-12-02T05:03:57.632Z",
+    "savedAt": "2026-12-02T05:04:08.639Z",
     "opening": {
       "vihali": 10797552925,
       "personal": 923184707

@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "source": "Dashboard Treasury Balance · sheet Balance",
   "fx": 26300,
-  "total": 11402468,
+  "total": 11226581,
   "individuals": {
     "banks": [
       {
@@ -48,9 +48,9 @@
         {
           "bank": "BIDV",
           "depVnd": 9875411839,
-          "loanVnd": 26013389933,
+          "loanVnd": 26243389933,
           "depUsd": 92,
-          "net": -613519
+          "net": -622265
         },
         {
           "bank": "VietinBank",
@@ -76,12 +76,12 @@
         {
           "bank": "SC",
           "depVnd": 276515607,
-          "loanVnd": 22926548927,
+          "loanVnd": 22701637887,
           "depUsd": 9411,
-          "net": -851807
+          "net": -843255
         }
       ],
-      "net": -1464768
+      "net": -1464961
     },
     {
       "name": "Vixion",
@@ -112,43 +112,43 @@
   ],
   "osBank": 27548,
   "tokens": {
-    "stable": 1680238,
-    "btc": 1982462,
-    "eth": 5610158,
-    "other": 562808,
-    "total": 9835667,
+    "stable": 1623915,
+    "btc": 1965095,
+    "eth": 5515520,
+    "other": 555443,
+    "total": 9659974,
     "btcQty": 32.8,
-    "ethQty": 3302
+    "ethQty": 3303
   },
   "runway": {
-    "cash": 11405500,
+    "cash": 11229333,
     "cases": [
       {
         "key": "actual",
         "label": "Thực tế · TB 3 tháng gần nhất",
         "burn": null,
-        "months": 31.28,
+        "months": 30.79,
         "actual": true
       },
       {
         "key": "350k",
         "label": "Kịch bản 350K/tháng",
         "burn": 350000,
-        "months": 32.59
+        "months": 32.08
       },
       {
         "key": "400k",
         "label": "Kịch bản 400K/tháng",
         "burn": 400000,
-        "months": 28.51
+        "months": 28.07
       },
       {
         "key": "600k",
         "label": "Kịch bản 600K/tháng",
         "burn": 600000,
-        "months": 19.01
+        "months": 18.72
       }
     ]
   },
-  "generatedAt": "2026-12-01T06:00:58.044Z"
+  "generatedAt": "2026-12-02T06:01:06.543Z"
 }

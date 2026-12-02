@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
   "version": "Draft 1",
-  "updatedAt": "2026-12-02T05:05:00.000Z",
-  "updatedBy": "nguyen.khuong@atherlabs.com (Claude nhập theo chốt 02/12)",
+  "updatedAt": "2026-12-02T05:04:11.052Z",
+  "updatedBy": "nguyen.khuong@atherlabs.com",
   "opening": {
     "vihali": 10797552925,
     "personal": 923184707,
@@ -235,5 +235,110 @@
       }
     ],
     "personalLoans": 0
+  },
+  "snapshot": {
+    "savedAt": "2026-12-02T05:04:08.639Z",
+    "opening": {
+      "vihali": 10797552925,
+      "personal": 923184707
+    },
+    "lines": [
+      {
+        "id": "L007431226",
+        "date": "2026-12-02",
+        "entity": "vihali",
+        "dir": "out",
+        "label": "Trả nợ SC 007431226",
+        "amount": 231288654,
+        "source": "loan",
+        "note": "Gốc 224,911,040 · LS 5.75%"
+      },
+      {
+        "id": "L406004974623",
+        "date": "2026-12-11",
+        "entity": "vihali",
+        "dir": "out",
+        "label": "Trả nợ BIDV 406004974623",
+        "amount": 581740189,
+        "source": "loan",
+        "note": "Gốc 577,298,941 · LS 7.8%"
+      },
+      {
+        "id": "r52026-12",
+        "date": "2026-12-18",
+        "entity": "vihali",
+        "dir": "out",
+        "label": "Opex Vihali đi bằng thấu chi T12",
+        "amount": 100000000,
+        "source": "recurring"
+      },
+      {
+        "id": "r12026-12",
+        "date": "2026-12-20",
+        "entity": "personal",
+        "dir": "out",
+        "label": "Opex DOPA (gồm thẻ Visa BIDV 4639) T12",
+        "amount": 500000000,
+        "source": "recurring"
+      },
+      {
+        "id": "r22026-12",
+        "date": "2026-12-20",
+        "entity": "personal",
+        "dir": "out",
+        "label": "Opex Beyond Atoms (điều tiền theo KHNQ) T12",
+        "amount": 250000000,
+        "source": "recurring"
+      },
+      {
+        "id": "a3",
+        "date": "2026-12-23",
+        "entity": "personal",
+        "dir": "in",
+        "label": "Bán 39,000 USDT DOPA · trả lương DOPA T12",
+        "amount": 1006200000,
+        "source": "adhoc",
+        "note": "Anh Nguyên 02/12: lương DOPA T12 cash cần bán 39,000 USDT · giá tạm tính 25,800 VND/USDT sau phí; số thực theo giá bán"
+      },
+      {
+        "id": "INT2026-12",
+        "date": "2026-12-24",
+        "entity": "vihali",
+        "dir": "out",
+        "label": "Lãi vay BIDV định kỳ T12 (ước tính)",
+        "amount": 168240896,
+        "source": "interest",
+        "note": "Dư nợ BIDV thấu chi + VLĐ × lãi suất × 30 ngày/365 · gồm 2,825,615 do thấu chi tăng trong kỳ (LS bq 7.78%)"
+      },
+      {
+        "id": "L007464194",
+        "date": "2026-12-25",
+        "entity": "vihali",
+        "dir": "out",
+        "label": "Trả nợ SC 007464194",
+        "amount": 2327237706,
+        "source": "loan",
+        "note": "Gốc 2,263,412,572 · LS 5.75%"
+      },
+      {
+        "id": "r42026-12",
+        "date": "2026-12-25",
+        "entity": "personal",
+        "dir": "out",
+        "label": "Lương nhân viên DOPA T12",
+        "amount": 1006200000,
+        "source": "recurring"
+      },
+      {
+        "id": "L007484215",
+        "date": "2027-01-06",
+        "entity": "vihali",
+        "dir": "out",
+        "label": "Trả nợ SC 007484215",
+        "amount": 935578987,
+        "source": "loan",
+        "note": "Gốc 909,781,085 · LS 5.75%"
+      }
+    ]
   }
 }

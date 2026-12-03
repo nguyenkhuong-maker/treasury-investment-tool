@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T06:01:06.893Z",
+ "generatedAt": "2026-12-03T06:00:59.769Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1662,11 +1662,30 @@
    }
   },
   "2026-12": {
-   "vihali": [],
+   "vihali": [
+    {
+     "date": "2026-12-02",
+     "source": "BIDV TC",
+     "cat": "loan",
+     "key": "SC|2026-12-02",
+     "label": "Trả gốc lãi SC VLĐ đến hạn 02/12/2026",
+     "payee": "Standard Chartered",
+     "amount": 224911040
+    },
+    {
+     "date": "2026-12-02",
+     "source": "BIDV TC",
+     "cat": "loan",
+     "key": "SC|2026-12-02",
+     "label": "Trả gốc lãi SC VLĐ đến hạn 02/12/2026",
+     "payee": "Standard Chartered",
+     "amount": 6377614
+    }
+   ],
    "personal": [],
    "closing": {
     "odAvailable": 10567552925,
-    "asOf": "2026-12-02"
+    "asOf": "2026-12-03"
    }
   }
  }

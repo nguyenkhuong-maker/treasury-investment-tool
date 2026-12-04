@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T06:00:59.769Z",
+ "generatedAt": "2026-12-04T06:00:58.442Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1682,10 +1682,75 @@
      "amount": 6377614
     }
    ],
-   "personal": [],
+   "personal": [
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Womenday (20/10 & 8/3)",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 3118582
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Womenday (20/10 & 8/3)",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 235000
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Office Equipment",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 292500
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Back-up/ Contingency",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 1200000
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Chi phí khác",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 82723384
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Tax expenses (CIT, business tax…)",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 2301061
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Chi phí khác",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 12371697
+    },
+    {
+     "date": "2026-12-03",
+     "cat": "opex-dopa",
+     "label": "Office Equipment",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 18991999
+    }
+   ],
    "closing": {
     "odAvailable": 10567552925,
-    "asOf": "2026-12-03"
+    "asOf": "2026-12-04"
    }
   }
  }

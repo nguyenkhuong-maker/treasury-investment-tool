@@ -1,17 +1,17 @@
 {
   "meta": {
     "name": "Crypto Assets Snapshot",
-    "updatedAt": "2026-12-07T08:53:17+07:00",
+    "updatedAt": "2026-12-07T13:00:57+07:00",
     "priceDate": "6-Dec-2026",
     "source": "Sheet Crypto Assets (Sipher's Wallets)"
   },
   "prices": {
-    "SOL": 60.65,
-    "BTC": 46266.53,
-    "ETH": 1428.62,
-    "JitoSOL": 79.84,
+    "SOL": 61.34,
+    "BTC": 47752.34,
+    "ETH": 1476.42,
+    "JitoSOL": 81.17,
     "SIPHER": 0.0014,
-    "SAFE": 0.0654
+    "SAFE": 0.0663
   },
   "tokens": [
     {
@@ -22,35 +22,35 @@
     {
       "k": "BTC",
       "qty": 32.8,
-      "usd": 1517554
+      "usd": 1566289
     },
     {
       "k": "ETH",
-      "qty": 3302.81,
-      "usd": 4742168
+      "qty": 3304.68,
+      "usd": 4903610
     },
     {
       "k": "SOL",
       "qty": 7324.94,
-      "usd": 444257
+      "usd": 449312
     },
     {
       "k": "OP",
       "qty": 216666,
-      "usd": 14170
+      "usd": 14365
     },
     {
       "k": "Others",
       "qty": 0,
-      "usd": 6057
+      "usd": 6186
     }
   ],
   "totals": {
     "stable": 1623915,
-    "btc": 1517554,
-    "eth": 4742171,
-    "other": 464484,
-    "total": 8348124
+    "btc": 1566290,
+    "eth": 4903610,
+    "other": 469863,
+    "total": 8563678
   },
   "wallets": [
     {
@@ -75,9 +75,9 @@
       "address": "0x1198…1295",
       "stable": 0,
       "btc": 0,
-      "eth": 3010514,
+      "eth": 3114016,
       "other": 391,
-      "total": 3010905
+      "total": 3114407
     },
     {
       "group": "ERC-20 Wallet",
@@ -88,9 +88,9 @@
       "address": "0x1299…b663",
       "stable": 0,
       "btc": 0,
-      "eth": 210797,
-      "other": 1619,
-      "total": 212416
+      "eth": 217850,
+      "other": 1670,
+      "total": 219520
     },
     {
       "group": "ERC-20 Wallet",
@@ -113,10 +113,10 @@
       "type": "Gnosis Safe",
       "address": "0x1390…243F",
       "stable": 1621048,
-      "btc": 12,
-      "eth": 363272,
-      "other": 4047,
-      "total": 1988379
+      "btc": 13,
+      "eth": 375426,
+      "other": 4125,
+      "total": 2000612
     },
     {
       "group": "ERC-20 Wallet",
@@ -140,9 +140,9 @@
       "address": "0x1299…b663",
       "stable": 0,
       "btc": 0,
-      "eth": 2707,
+      "eth": 2798,
       "other": 0,
-      "total": 2707
+      "total": 2798
     },
     {
       "group": "Polygon Wallet",
@@ -178,10 +178,10 @@
       "type": "Ví thường",
       "address": "0x3e8c…9a16",
       "stable": 0,
-      "btc": 1332477,
+      "btc": 1375268,
       "eth": 0,
       "other": 0,
-      "total": 1332477
+      "total": 1375268
     },
     {
       "group": "ERC-20 Wallet & Solana Wallet",
@@ -193,8 +193,8 @@
       "stable": 0,
       "btc": 0,
       "eth": 0,
-      "other": 444257,
-      "total": 444257
+      "other": 449312,
+      "total": 449312
     },
     {
       "group": "ERC-20 Wallet & Solana Wallet",
@@ -204,10 +204,10 @@
       "type": "Ví lạnh",
       "address": "0x3BC1…c002",
       "stable": 0,
-      "btc": 185065,
-      "eth": 1153690,
+      "btc": 191009,
+      "eth": 1192290,
       "other": 0,
-      "total": 1338755
+      "total": 1383299
     },
     {
       "group": "Sipher Gaming Revenue",
@@ -218,9 +218,9 @@
       "address": "0x6EFE…cdb2",
       "stable": 1550,
       "btc": 0,
-      "eth": 81,
+      "eth": 84,
       "other": 0,
-      "total": 1631
+      "total": 1634
     },
     {
       "group": "Sipher Gaming Revenue",
@@ -231,9 +231,9 @@
       "address": "0x819B…1e41",
       "stable": 521,
       "btc": 0,
-      "eth": 73,
+      "eth": 75,
       "other": 0,
-      "total": 594
+      "total": 596
     },
     {
       "group": "Sipher Gaming Revenue",
@@ -244,9 +244,9 @@
       "address": "0xb1d0…2723",
       "stable": 766,
       "btc": 0,
-      "eth": 1036,
+      "eth": 1070,
       "other": 0,
-      "total": 1802
+      "total": 1836
     },
     {
       "group": "Capytal War Gaming Revenue",
@@ -323,8 +323,8 @@
       "stable": 0,
       "btc": 0,
       "eth": 0,
-      "other": 14170,
-      "total": 14170
+      "other": 14365,
+      "total": 14365
     },
     {
       "group": "GIN Limited - OP Funds",

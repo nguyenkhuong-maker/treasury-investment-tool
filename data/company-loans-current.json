@@ -1,9 +1,9 @@
 {
   "meta": {
     "name": "Company Loans Current Snapshot",
-    "updatedAt": "2026-12-07T08:53:16+07:00",
+    "updatedAt": "2026-12-07T13:00:57+07:00",
     "hasHistory": false,
-    "source": "Google Sheets live export 2026-12-07T01:52:28.663Z",
+    "source": "Google Sheets live export 2026-12-07T06:00:02.904Z",
     "abbreviationDefinitions": {
       "BIDV TN": "BIDV chi nhánh Thống Nhất",
       "BIDV TS": "BIDV chi nhánh Trường Sơn",
@@ -17,7 +17,7 @@
     },
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-07T01:52:28.663Z",
+      "generatedAt": "2026-12-07T06:00:02.904Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -688,6 +688,50 @@
       "principalOutstanding": 259888040,
       "interestPayable": 7328487,
       "projectedSettlement": 267216527,
+      "notes": "Khế ước active.",
+      "collateralGroupName": "Cụm SC VLĐ — 3 sổ cá nhân SC của Hồ Thị Yến Nhi",
+      "depositCodes": [
+        "44-1470100-04",
+        "44-1470100-06",
+        "SC-HCM-Hồ Thị Yến Nhi-2940000000"
+      ],
+      "mappingStatus": "confirmed",
+      "mappingNote": "Toàn bộ khoản vay vốn lưu động SC được đảm bảo chung bằng 3 sổ cá nhân SC: 44-1470100-04, 44-1470100-06 và sổ 2.94 tỷ (07/07/2026)."
+    },
+    {
+      "bank": "Standard Chartered",
+      "group": "working-capital",
+      "company": "VIHALI",
+      "loanCode": "007696386",
+      "loanName": "SC VLĐ",
+      "disbursementDate": "2026-11-26",
+      "maturityDate": "2027-05-25",
+      "interestRate": 5.75,
+      "principalOutstanding": 2385430174,
+      "interestPayable": 67641650,
+      "projectedSettlement": 2453071824,
+      "notes": "Khế ước active.",
+      "collateralGroupName": "Cụm SC VLĐ — 3 sổ cá nhân SC của Hồ Thị Yến Nhi",
+      "depositCodes": [
+        "44-1470100-04",
+        "44-1470100-06",
+        "SC-HCM-Hồ Thị Yến Nhi-2940000000"
+      ],
+      "mappingStatus": "confirmed",
+      "mappingNote": "Toàn bộ khoản vay vốn lưu động SC được đảm bảo chung bằng 3 sổ cá nhân SC: 44-1470100-04, 44-1470100-06 và sổ 2.94 tỷ (07/07/2026)."
+    },
+    {
+      "bank": "Standard Chartered",
+      "group": "working-capital",
+      "company": "VIHALI",
+      "loanCode": "007707554",
+      "loanName": "SC VLĐ",
+      "disbursementDate": "2026-12-04",
+      "maturityDate": "2027-06-02",
+      "interestRate": 5.75,
+      "principalOutstanding": 774608160,
+      "interestPayable": 21964916,
+      "projectedSettlement": 796573076,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm SC VLĐ — 3 sổ cá nhân SC của Hồ Thị Yến Nhi",
       "depositCodes": [

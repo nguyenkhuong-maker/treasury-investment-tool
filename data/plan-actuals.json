@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T06:00:58.442Z",
+ "generatedAt": "2026-12-07T01:53:21.148Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1750,7 +1750,7 @@
    ],
    "closing": {
     "odAvailable": 10567552925,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-07"
    }
   }
  }

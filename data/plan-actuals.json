@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T06:00:57.832Z",
+ "generatedAt": "2026-12-08T06:01:08.528Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1680,6 +1680,42 @@
      "label": "Trả gốc lãi SC VLĐ đến hạn 02/12/2026",
      "payee": "Standard Chartered",
      "amount": 6377614
+    },
+    {
+     "date": "2026-12-04",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Chi phí khác",
+     "payee": "BHXH",
+     "amount": 247727040
+    },
+    {
+     "date": "2026-12-04",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Cleaning service",
+     "payee": "RENTOKIL",
+     "amount": 3330720
+    },
+    {
+     "date": "2026-12-04",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Cleaning service",
+     "payee": "NOVOKING",
+     "amount": 6350400
+    },
+    {
+     "date": "2026-12-04",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Office Equipment",
+     "payee": "SIEU TOC",
+     "amount": 517200000
     }
    ],
    "personal": [
@@ -1750,7 +1786,7 @@
    ],
    "closing": {
     "odAvailable": 10567552925,
-    "asOf": "2026-12-07"
+    "asOf": "2026-12-08"
    }
   }
  }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:01:08.528Z",
+ "generatedAt": "2026-12-09T06:01:05.166Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1716,6 +1716,24 @@
      "label": "Office Equipment",
      "payee": "SIEU TOC",
      "amount": 517200000
+    },
+    {
+     "date": "2026-12-09",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Tax expenses (CIT, business tax…)",
+     "payee": "Chi cục thuế",
+     "amount": 1064760
+    },
+    {
+     "date": "2026-12-09",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "PIT (%)",
+     "payee": "Chi cục thuế",
+     "amount": 3500000
     }
    ],
    "personal": [
@@ -1782,11 +1800,19 @@
      "entity": "Dopa JSC",
      "payee": "Ẩn tên",
      "amount": 18991999
+    },
+    {
+     "date": "2026-12-09",
+     "cat": "opex-dopa",
+     "label": "Fixed Employee Benefits",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 7000000
     }
    ],
    "closing": {
     "odAvailable": 10567552925,
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-09"
    }
   }
  }

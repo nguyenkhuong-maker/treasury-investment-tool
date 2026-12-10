@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T06:01:05.166Z",
+ "generatedAt": "2026-12-10T06:01:01.523Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1734,6 +1734,24 @@
      "label": "PIT (%)",
      "payee": "Chi cục thuế",
      "amount": 3500000
+    },
+    {
+     "date": "2026-12-10",
+     "source": "BIDV TC",
+     "cat": "loan",
+     "key": "SC|2026-12-25",
+     "label": "Trả gốc lãi SC VLĐ đến hạn 25/12/2026",
+     "payee": "Standard Chartered",
+     "amount": 2263412572
+    },
+    {
+     "date": "2026-12-10",
+     "source": "BIDV TC",
+     "cat": "loan",
+     "key": "SC|2026-12-25",
+     "label": "Trả gốc lãi SC VLĐ đến hạn 25/12/2026",
+     "payee": "Standard Chartered",
+     "amount": 63825134
     }
    ],
    "personal": [
@@ -1811,8 +1829,8 @@
     }
    ],
    "closing": {
-    "odAvailable": 10567552925,
-    "asOf": "2026-12-09"
+    "odAvailable": 8247552925,
+    "asOf": "2026-12-10"
    }
   }
  }

@@ -1,14 +1,14 @@
 {
   "meta": {
     "name": "Personal Treasury Current Snapshot",
-    "updatedAt": "2026-12-09T13:01:04+07:00",
-    "source": "Google Sheets live export 2026-12-09T06:00:04.172Z",
+    "updatedAt": "2026-12-10T13:01:00+07:00",
+    "source": "Google Sheets live export 2026-12-10T06:00:02.983Z",
     "hasHistory": false,
     "focusSection": "Bảng kê theo dõi các khoản tiền gửi tiết kiệm VND từ nguồn HOÁN ĐỔI USD STABLES SANG VND",
     "status": "updated_from_live_online_sheet",
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-09T06:00:04.172Z",
+      "generatedAt": "2026-12-10T06:00:02.983Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -358,7 +358,6 @@
       "accruedInterest": 235200000,
       "projectedSettlement": 3175200000,
       "linkedLoanCodes": [
-        "007464194",
         "007484215",
         "007517847",
         "007535213",

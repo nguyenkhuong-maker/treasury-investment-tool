@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T06:01:01.523Z",
+ "generatedAt": "2026-12-11T06:00:55.929Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1737,6 +1737,42 @@
     },
     {
      "date": "2026-12-10",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Office rental fee",
+     "payee": "AN THUY ANH",
+     "amount": 291000600
+    },
+    {
+     "date": "2026-12-10",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Electricity bills",
+     "payee": "AN THUY ANH",
+     "amount": 106560640
+    },
+    {
+     "date": "2026-12-10",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Parking fee",
+     "payee": "AN THUY ANH",
+     "amount": 23289750
+    },
+    {
+     "date": "2026-12-10",
+     "source": "SC VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Office Equipment",
+     "payee": "SIEU TOC",
+     "amount": 1206800000
+    },
+    {
+     "date": "2026-12-10",
      "source": "BIDV TC",
      "cat": "loan",
      "key": "SC|2026-12-25",
@@ -1752,6 +1788,24 @@
      "label": "Trả gốc lãi SC VLĐ đến hạn 25/12/2026",
      "payee": "Standard Chartered",
      "amount": 63825134
+    },
+    {
+     "date": "2026-12-11",
+     "source": "BIDV TC",
+     "cat": "loan",
+     "key": "BIDV|2026-12-11",
+     "label": "Trả gốc lãi BIDV VLĐ đến hạn 11/12/2026",
+     "payee": "BIDV",
+     "amount": 577298941
+    },
+    {
+     "date": "2026-12-11",
+     "source": "BIDV TC",
+     "cat": "loan",
+     "key": "BIDV|2026-12-11",
+     "label": "Trả gốc lãi BIDV VLĐ đến hạn 11/12/2026",
+     "payee": "BIDV",
+     "amount": 1973888
     }
    ],
    "personal": [
@@ -1829,8 +1883,8 @@
     }
    ],
    "closing": {
-    "odAvailable": 8247552925,
-    "asOf": "2026-12-10"
+    "odAvailable": 7667552925,
+    "asOf": "2026-12-11"
    }
   }
  }

@@ -1,14 +1,14 @@
 {
   "meta": {
     "name": "Personal Treasury Current Snapshot",
-    "updatedAt": "2026-12-10T13:01:00+07:00",
-    "source": "Google Sheets live export 2026-12-10T06:00:02.983Z",
+    "updatedAt": "2026-12-11T13:00:55+07:00",
+    "source": "Google Sheets live export 2026-12-11T06:00:03.198Z",
     "hasHistory": false,
     "focusSection": "Bảng kê theo dõi các khoản tiền gửi tiết kiệm VND từ nguồn HOÁN ĐỔI USD STABLES SANG VND",
     "status": "updated_from_live_online_sheet",
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-10T06:00:02.983Z",
+      "generatedAt": "2026-12-11T06:00:03.198Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -121,7 +121,6 @@
       "accruedInterest": 240000000,
       "projectedSettlement": 3240000000,
       "linkedLoanCodes": [
-        "406004974623",
         "402005414934",
         "401005541941",
         "400005566559",
@@ -270,7 +269,8 @@
         "007672904",
         "007679345",
         "007696386",
-        "007707554"
+        "007707554",
+        "007715834"
       ],
       "collateralGroupName": "Cụm SC VLĐ — 3 sổ cá nhân SC của Hồ Thị Yến Nhi",
       "mappingNote": "Đang đảm bảo cho toàn bộ cụm vay vốn lưu động SC.",
@@ -333,7 +333,8 @@
         "007672904",
         "007679345",
         "007696386",
-        "007707554"
+        "007707554",
+        "007715834"
       ],
       "collateralGroupName": "Cụm SC VLĐ — 3 sổ cá nhân SC của Hồ Thị Yến Nhi",
       "mappingNote": "Đang đảm bảo cho toàn bộ cụm vay vốn lưu động SC.",
@@ -374,7 +375,8 @@
         "007672904",
         "007679345",
         "007696386",
-        "007707554"
+        "007707554",
+        "007715834"
       ],
       "collateralGroupName": "Cụm SC VLĐ — 3 sổ cá nhân SC của Hồ Thị Yến Nhi",
       "mappingNote": "Đang đảm bảo cho toàn bộ cụm vay vốn lưu động SC.",

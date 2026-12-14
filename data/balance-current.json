@@ -2,7 +2,7 @@
   "asOf": "2026-12-14",
   "source": "Dashboard Treasury Balance · sheet Balance",
   "fx": 26300,
-  "total": 9899541,
+  "total": 9972279,
   "individuals": {
     "banks": [
       {
@@ -113,42 +113,42 @@
   "osBank": 27548,
   "tokens": {
     "stable": 1623915,
-    "btc": 1547694,
-    "eth": 4822447,
-    "other": 437225,
-    "total": 8431282,
+    "btc": 1555676,
+    "eth": 4880775,
+    "other": 443655,
+    "total": 8504021,
     "btcQty": 32.8,
     "ethQty": 3305
   },
   "runway": {
-    "cash": 9901833,
+    "cash": 9976333,
     "cases": [
       {
         "key": "actual",
         "label": "Thực tế · TB 3 tháng gần nhất",
         "burn": null,
-        "months": 27.15,
+        "months": 27.35,
         "actual": true
       },
       {
         "key": "350k",
         "label": "Kịch bản 350K/tháng",
         "burn": 350000,
-        "months": 28.29
+        "months": 28.5
       },
       {
         "key": "400k",
         "label": "Kịch bản 400K/tháng",
         "burn": 400000,
-        "months": 24.76
+        "months": 24.94
       },
       {
         "key": "600k",
         "label": "Kịch bản 600K/tháng",
         "burn": 600000,
-        "months": 16.5
+        "months": 16.63
       }
     ]
   },
-  "generatedAt": "2026-12-14T02:07:24.708Z"
+  "generatedAt": "2026-12-14T06:00:58.047Z"
 }

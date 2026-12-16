@@ -1,14 +1,14 @@
 {
   "meta": {
     "name": "Personal Treasury Current Snapshot",
-    "updatedAt": "2026-12-15T13:00:56+07:00",
-    "source": "Google Sheets live export 2026-12-15T06:00:02.578Z",
+    "updatedAt": "2026-12-16T13:00:54+07:00",
+    "source": "Google Sheets live export 2026-12-16T06:00:03.144Z",
     "hasHistory": false,
     "focusSection": "Bảng kê theo dõi các khoản tiền gửi tiết kiệm VND từ nguồn HOÁN ĐỔI USD STABLES SANG VND",
     "status": "updated_from_live_online_sheet",
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-15T06:00:02.578Z",
+      "generatedAt": "2026-12-16T06:00:03.144Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -21,9 +21,9 @@
     }
   },
   "summary": {
-    "totalPersonalDeposits": 86812636271,
+    "totalPersonalDeposits": 86770733187,
     "totalPersonalLoans": 10780000000,
-    "netPersonalTreasury": 76032636271,
+    "netPersonalTreasury": 75990733187,
     "totalOutsideInvestments": 20000000000
   },
   "personalDeposits": [
@@ -408,17 +408,17 @@
       "depositCode": "VPB-PL-DTT-ACCOUNT",
       "depositType": "Không kỳ hạn",
       "certificateNumber": "09388885678",
-      "principal": 117069645,
-      "amountOnCertificate": 117069645,
+      "principal": 75166561,
+      "amountOnCertificate": 75166561,
       "interestRate": null,
       "openDate": null,
       "maturityDate": null,
       "interestPayoutType": "Không kỳ hạn",
       "pledged": false,
       "pledgedAmount": 0,
-      "unpledgedAmount": 117069645,
+      "unpledgedAmount": 75166561,
       "accruedInterest": 0,
-      "projectedSettlement": 117069645
+      "projectedSettlement": 75166561
     },
     {
       "owner": "Nguyễn Trung Tín",

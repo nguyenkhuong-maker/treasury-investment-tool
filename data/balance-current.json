@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "source": "Dashboard Treasury Balance · sheet Balance",
   "fx": 26300,
-  "total": 9516524,
+  "total": 9633341,
   "individuals": {
     "banks": [
       {
@@ -33,12 +33,12 @@
       {
         "bank": "VPBank",
         "pledged": 0,
-        "unpledged": 31449
+        "unpledged": 29806
       }
     ],
     "pledged": 2103186,
-    "unpledged": 878486,
-    "total": 2981672,
+    "unpledged": 876842,
+    "total": 2980029,
     "loans": 422745
   },
   "entities": [
@@ -113,42 +113,42 @@
   "osBank": 27548,
   "tokens": {
     "stable": 1623915,
-    "btc": 1457686,
-    "eth": 4544722,
-    "other": 421942,
-    "total": 8048266,
+    "btc": 1468642,
+    "eth": 4646672,
+    "other": 427497,
+    "total": 8166726,
     "btcQty": 32.8,
     "ethQty": 3305
   },
   "runway": {
-    "cash": 9520667,
+    "cash": 9635833,
     "cases": [
       {
         "key": "actual",
         "label": "Thực tế · TB 3 tháng gần nhất",
         "burn": null,
-        "months": 26.1,
+        "months": 26.42,
         "actual": true
       },
       {
         "key": "350k",
         "label": "Kịch bản 350K/tháng",
         "burn": 350000,
-        "months": 27.2
+        "months": 27.53
       },
       {
         "key": "400k",
         "label": "Kịch bản 400K/tháng",
         "burn": 400000,
-        "months": 23.8
+        "months": 24.09
       },
       {
         "key": "600k",
         "label": "Kịch bản 600K/tháng",
         "burn": 600000,
-        "months": 15.87
+        "months": 16.06
       }
     ]
   },
-  "generatedAt": "2026-12-15T06:00:56.734Z"
+  "generatedAt": "2026-12-16T06:00:54.585Z"
 }

@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "source": "Dashboard Treasury Balance · sheet Balance",
   "fx": 26300,
-  "total": 9633341,
+  "total": 9632742,
   "individuals": {
     "banks": [
       {
@@ -113,10 +113,10 @@
   "osBank": 27548,
   "tokens": {
     "stable": 1623915,
-    "btc": 1468642,
-    "eth": 4646672,
-    "other": 427497,
-    "total": 8166726,
+    "btc": 1479113,
+    "eth": 4635964,
+    "other": 427134,
+    "total": 8166127,
     "btcQty": 32.8,
     "ethQty": 3305
   },
@@ -150,5 +150,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T06:00:54.585Z"
+  "generatedAt": "2026-12-17T06:01:01.923Z"
 }

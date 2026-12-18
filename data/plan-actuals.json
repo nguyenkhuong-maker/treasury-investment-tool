@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:01:02.099Z",
+ "generatedAt": "2026-12-18T06:00:49.802Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1736,6 +1736,15 @@
      "amount": 3500000
     },
     {
+     "date": "2026-12-09",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "PIT (%)",
+     "payee": "Chi cục thuế",
+     "amount": 22750
+    },
+    {
      "date": "2026-12-10",
      "source": "SC VLD",
      "cat": "opex",
@@ -1806,6 +1815,60 @@
      "label": "Trả gốc lãi BIDV VLĐ đến hạn 11/12/2026",
      "payee": "BIDV",
      "amount": 1973888
+    },
+    {
+     "date": "2026-12-17",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Office Equipment",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 2542400
+    },
+    {
+     "date": "2026-12-17",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Back-up/ Contingency",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 21550
+    },
+    {
+     "date": "2026-12-17",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 1946000
+    },
+    {
+     "date": "2026-12-17",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 499100
+    },
+    {
+     "date": "2026-12-17",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 1903100
+    },
+    {
+     "date": "2026-12-17",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "Cá nhân (ẩn tên)",
+     "amount": 439500
     }
    ],
    "personal": [
@@ -1880,11 +1943,99 @@
      "entity": "Dopa JSC",
      "payee": "Ẩn tên",
      "amount": 7000000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Google Mail, Google Docs, Google Sheet",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 4266446
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Snack & Drinks",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 2824000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Back-up/ Contingency",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 1000000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Snack & Drinks",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 230000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Office Equipment",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 15540000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Buddy",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 978000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Birthday Gift",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 5000000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Dining meals",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 196000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Others (token,...)",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 2599000
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Chi phí khác",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 8247798
+    },
+    {
+     "date": "2026-12-17",
+     "cat": "opex-dopa",
+     "label": "Domain( Namecheap, Mat Bao...)",
+     "entity": "Dopa JSC",
+     "payee": "CÔNG TY CỔ PHẦN MẮT BÃO",
+     "amount": 1021840
     }
    ],
    "closing": {
     "odAvailable": 7667552925,
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   }
  }

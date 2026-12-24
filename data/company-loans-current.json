@@ -1,9 +1,9 @@
 {
   "meta": {
     "name": "Company Loans Current Snapshot",
-    "updatedAt": "2026-12-23T13:00:52+07:00",
+    "updatedAt": "2026-12-24T13:00:47+07:00",
     "hasHistory": false,
-    "source": "Google Sheets live export 2026-12-23T06:00:03.913Z",
+    "source": "Google Sheets live export 2026-12-24T06:00:02.793Z",
     "abbreviationDefinitions": {
       "BIDV TN": "BIDV chi nhánh Thống Nhất",
       "BIDV TS": "BIDV chi nhánh Trường Sơn",
@@ -17,7 +17,7 @@
     },
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-23T06:00:03.913Z",
+      "generatedAt": "2026-12-24T06:00:02.793Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -30,11 +30,11 @@
     }
   },
   "summary": {
-    "totalOutstanding": 51406575457,
-    "availableLimit": 12767772466,
-    "bidvAvailableLimit": 11442572297,
+    "totalOutstanding": 51608746457,
+    "availableLimit": 12565601466,
+    "bidvAvailableLimit": 11240401297,
     "scAvailableLimit": 1325200169,
-    "bidvOverdraftAvailableLimit": 7667552925,
+    "bidvOverdraftAvailableLimit": 7465381925,
     "bidvWorkingCapitalAvailableLimit": 3775019372
   },
   "maturityFocus": [
@@ -80,7 +80,7 @@
       "maturityDate": "2027-03-03",
       "interestRate": 7.06,
       "principalOutstanding": 4945475635,
-      "projectedSettlement": 5056282873,
+      "projectedSettlement": 5060240274,
       "notes": "Khoản thấu chi TS hiện hữu; hạn mức còn lại lấy theo cột C Hạn mức của sheet Loan-BIDV."
     }
   ],
@@ -96,8 +96,8 @@
       "interestRate": 7.06,
       "pledgedAccount": "HĐ TGCKH 04-2024/HĐTG",
       "principalOutstanding": 4945475635,
-      "interestPayable": 110807238,
-      "projectedSettlement": 5056282873,
+      "interestPayable": 114764639,
+      "projectedSettlement": 5060240274,
       "availableLimit": 4524365,
       "notes": "Khoản thấu chi TS hiện hữu; hạn mức còn lại lấy theo cột C Hạn mức của sheet Loan-BIDV.",
       "collateralGroupName": "Sổ công ty VIHALI BIDV",
@@ -121,10 +121,10 @@
       "maturityDate": "2027-03-22",
       "interestRate": 8.2,
       "pledgedAccount": "-",
-      "principalOutstanding": 9428795180,
-      "interestPayable": 59310997,
-      "projectedSettlement": 9488106177,
-      "availableLimit": 7371204820,
+      "principalOutstanding": 9630966180,
+      "interestPayable": 62746404,
+      "projectedSettlement": 9693712584,
+      "availableLimit": 7169033820,
       "notes": "Khoản thấu chi mới tại BIDV TN; đang còn dư nợ và còn hạn mức chưa giải ngân.",
       "collateralGroupName": "Sổ cá nhân BIDV của Hồ Thị Yến Nhi",
       "depositCodes": [
@@ -148,8 +148,8 @@
       "interestRate": 7.1,
       "pledgedAccount": "HĐ TGCKH 05-2024/HĐTG",
       "principalOutstanding": 4597224058,
-      "interestPayable": 56476149,
-      "projectedSettlement": 8161438309,
+      "interestPayable": 58493155,
+      "projectedSettlement": 8163455315,
       "availableLimit": 2775942,
       "notes": "Khoản thấu chi TS có dư nợ; hạn mức còn lại lấy theo cột C Hạn mức của sheet Loan-BIDV.",
       "collateralGroupName": "Sổ công ty VIHALI BIDV",
@@ -200,8 +200,8 @@
       "interestRate": 8.3,
       "pledgedAccount": "810004228033",
       "principalOutstanding": 8369615491,
-      "interestPayable": 53290374,
-      "projectedSettlement": 8422905865,
+      "interestPayable": 55193601,
+      "projectedSettlement": 8424809092,
       "availableLimit": 289047798,
       "notes": "Khoản thấu chi còn hiệu lực, hiện chưa có dư nợ.",
       "branchCode": "TN",
@@ -254,8 +254,8 @@
       "interestRate": 8.4,
       "pledgedAccount": "",
       "principalOutstanding": 654314855,
-      "interestPayable": 4216297,
-      "projectedSettlement": 658531152,
+      "interestPayable": 4366879,
+      "projectedSettlement": 658681734,
       "notes": "Kh? ??c active theo live export 30/09/2026.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -274,8 +274,8 @@
       "maturityDate": "2027-04-15",
       "interestRate": 8.4,
       "principalOutstanding": 470135033,
-      "interestPayable": 3029473,
-      "projectedSettlement": 473164506,
+      "interestPayable": 3137668,
+      "projectedSettlement": 473272701,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -294,8 +294,8 @@
       "maturityDate": "2027-04-23",
       "interestRate": 8.4,
       "principalOutstanding": 39665600,
-      "interestPayable": 255599,
-      "projectedSettlement": 39921199,
+      "interestPayable": 264727,
+      "projectedSettlement": 39930327,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -314,8 +314,8 @@
       "maturityDate": "2027-05-05",
       "interestRate": 8.4,
       "principalOutstanding": 60865140,
-      "interestPayable": 392205,
-      "projectedSettlement": 61257345,
+      "interestPayable": 406212,
+      "projectedSettlement": 61271352,
       "notes": "Khế ước active.",
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "depositCodes": [
@@ -781,8 +781,8 @@
         "1440328001",
         "1440267672"
       ],
-      "totalOutstanding": 17798410671,
-      "totalAvailableLimit": 7660252618
+      "totalOutstanding": 18000581671,
+      "totalAvailableLimit": 7458081618
     },
     {
       "groupCode": "bidv-overdraft-ts",

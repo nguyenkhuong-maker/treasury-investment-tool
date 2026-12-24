@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:00:53.298Z",
+ "generatedAt": "2026-12-24T06:00:48.053Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1869,6 +1869,24 @@
      "label": "Snack & Drinks",
      "payee": "Cá nhân (ẩn tên)",
      "amount": 439500
+    },
+    {
+     "date": "2026-12-22",
+     "source": "Khác",
+     "cat": "opex",
+     "key": null,
+     "label": "Annual Health Check, PTI",
+     "payee": "PVI",
+     "amount": -23603325
+    },
+    {
+     "date": "2026-12-23",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Event - Christmas",
+     "payee": "ĐAKAO",
+     "amount": 27075000
     }
    ],
    "personal": [
@@ -2034,8 +2052,8 @@
     }
    ],
    "closing": {
-    "odAvailable": 7667552925,
-    "asOf": "2026-12-23"
+    "odAvailable": 7465381925,
+    "asOf": "2026-12-24"
    }
   }
  }

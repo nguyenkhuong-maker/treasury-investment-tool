@@ -504,13 +504,13 @@
       "principalOriginal": 11236500000,
       "principalOutstanding": 11236500000,
       "interestRate": 9,
-      "interestPayoutType": "6T đầu 9%, 6T sau 10% · CĐT hỗ trợ lãi suất 24T · ân hạn gốc 24T",
+      "interestPayoutType": "6T đầu 9%, 6T sau 10% · CĐT hỗ trợ lãi suất 24T · ân hạn gốc 24T · không tính runway",
       "disbursementDate": "2026-12-23",
       "maturityDate": null,
       "interestPayable": 0,
       "projectedSettlement": 11236500000,
       "collateralDepositCodes": [],
-      "notes": "Vay mua căn A-29.07. CĐT hỗ trợ lãi suất và ân hạn gốc 24 tháng (dự kiến đến 23/12/2028), chưa phải trả gốc lãi trong thời gian này"
+      "notes": "Vay mua căn A-29.07. CĐT hỗ trợ lãi suất và ân hạn gốc 24 tháng (dự kiến đến 23/12/2028), chưa phải trả gốc lãi trong thời gian này nên không tính runway"
     },
     {
       "borrower": "Đặng Thu Thảo",
@@ -519,13 +519,13 @@
       "principalOriginal": 11236500000,
       "principalOutstanding": 11236500000,
       "interestRate": 9,
-      "interestPayoutType": "6T đầu 9%, 6T sau 10% · CĐT hỗ trợ lãi suất 24T · ân hạn gốc 24T",
+      "interestPayoutType": "6T đầu 9%, 6T sau 10% · CĐT hỗ trợ lãi suất 24T · ân hạn gốc 24T · không tính runway",
       "disbursementDate": "2026-12-23",
       "maturityDate": null,
       "interestPayable": 0,
       "projectedSettlement": 11236500000,
       "collateralDepositCodes": [],
-      "notes": "Vay mua căn A-28.07. CĐT hỗ trợ lãi suất và ân hạn gốc 24 tháng (dự kiến đến 23/12/2028), chưa phải trả gốc lãi trong thời gian này"
+      "notes": "Vay mua căn A-28.07. CĐT hỗ trợ lãi suất và ân hạn gốc 24 tháng (dự kiến đến 23/12/2028), chưa phải trả gốc lãi trong thời gian này nên không tính runway"
     }
   ],
   "outsideInvestments": [

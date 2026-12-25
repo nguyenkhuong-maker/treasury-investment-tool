@@ -1,14 +1,14 @@
 {
   "meta": {
     "name": "Personal Treasury Current Snapshot",
-    "updatedAt": "2026-12-24T13:00:47+07:00",
-    "source": "Google Sheets live export 2026-12-24T06:00:02.793Z",
+    "updatedAt": "2026-12-25T14:34:12+07:00",
+    "source": "Google Sheets live export 2026-12-25T07:33:29.196Z",
     "hasHistory": false,
     "focusSection": "Bảng kê theo dõi các khoản tiền gửi tiết kiệm VND từ nguồn HOÁN ĐỔI USD STABLES SANG VND",
     "status": "updated_from_live_online_sheet",
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-24T06:00:02.793Z",
+      "generatedAt": "2026-12-25T07:33:29.196Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -22,9 +22,9 @@
   },
   "summary": {
     "totalPersonalDeposits": 86770733187,
-    "totalPersonalLoans": 10780000000,
-    "netPersonalTreasury": 75990733187,
-    "totalOutsideInvestments": 20000000000
+    "totalPersonalLoans": 33253000000,
+    "netPersonalTreasury": 53517733187,
+    "totalOutsideInvestments": 52473000000
   },
   "personalDeposits": [
     {
@@ -495,13 +495,43 @@
         "VIP0108857",
         "VIP0108899"
       ],
-      "notes": "Vay cá nhân HTYN cầm cố sổ BIDV VIP0108857 + VIP0108899 - đầu tư căn hộ Lincoln (10 tỷ), 780 tr về VPB a.Tín"
+      "notes": "Vay cá nhân HTYN cầm cố sổ BIDV VIP0108857 + VIP0108899 - đầu tư dự án (10 tỷ), 780 tr về VPB a.Tín"
+    },
+    {
+      "borrower": "Nguyễn Trung Tín",
+      "bank": "Vietinbank",
+      "loanCode": "PERSONAL-Vietinbank-NGUYENTRUNGTIN-2026-12-23",
+      "principalOriginal": 11236500000,
+      "principalOutstanding": 11236500000,
+      "interestRate": 9,
+      "interestPayoutType": "6T đầu 9%, 6T sau 10% · CĐT hỗ trợ lãi suất 24T · ân hạn gốc 24T · không tính runway",
+      "disbursementDate": "2026-12-23",
+      "maturityDate": null,
+      "interestPayable": 0,
+      "projectedSettlement": 11236500000,
+      "collateralDepositCodes": [],
+      "notes": "Vay mua căn A-29.07. CĐT hỗ trợ lãi suất và ân hạn gốc 24 tháng (dự kiến đến 23/12/2028), chưa phải trả gốc lãi trong thời gian này nên không tính runway"
+    },
+    {
+      "borrower": "Đặng Thu Thảo",
+      "bank": "Vietinbank",
+      "loanCode": "PERSONAL-Vietinbank-DANGTHUTHAO-2026-12-23",
+      "principalOriginal": 11236500000,
+      "principalOutstanding": 11236500000,
+      "interestRate": 9,
+      "interestPayoutType": "6T đầu 9%, 6T sau 10% · CĐT hỗ trợ lãi suất 24T · ân hạn gốc 24T · không tính runway",
+      "disbursementDate": "2026-12-23",
+      "maturityDate": null,
+      "interestPayable": 0,
+      "projectedSettlement": 11236500000,
+      "collateralDepositCodes": [],
+      "notes": "Vay mua căn A-28.07. CĐT hỗ trợ lãi suất và ân hạn gốc 24 tháng (dự kiến đến 23/12/2028), chưa phải trả gốc lãi trong thời gian này nên không tính runway"
     }
   ],
   "outsideInvestments": [
     {
-      "group": "Đầu tư Lincoln",
-      "label": "Đầu tư căn hộ Lincoln - đợt 1",
+      "group": "Đầu tư dự án",
+      "label": "Đầu tư dự án - đợt 1",
       "bank": "VPB-PL",
       "owner": "Nguyễn Trung Tín",
       "source": null,
@@ -510,14 +540,74 @@
       "notes": "Theo chỉ đạo anh Đức (FD) 25/11/2026"
     },
     {
-      "group": "Đầu tư Lincoln",
-      "label": "Đầu tư căn hộ Lincoln - đợt 2",
+      "group": "Đầu tư dự án",
+      "label": "Đầu tư dự án - đợt 2",
       "bank": "BIDV",
       "owner": "Hồ Thị Yến Nhi",
       "source": null,
       "amount": 10000000000,
       "date": "2026-11-25",
       "notes": "Khoản vay theo dõi ở bảng Các HĐ vay đang hiệu lực"
+    },
+    {
+      "group": "Đầu tư dự án",
+      "label": "Lincoln A-29.07 - đợt 1.1 (20% HĐMB)",
+      "bank": "VPB-PL",
+      "owner": "Nguyễn Trung Tín",
+      "source": "Vốn tự có · a.Tín",
+      "amount": 4494600000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư dự án",
+      "label": "Lincoln A-28.07 - đợt 1.1 (20% HĐMB)",
+      "bank": "MBB",
+      "owner": "Đặng Thu Thảo",
+      "source": "Vốn tự có · c.Thảo",
+      "amount": 4494600000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư dự án",
+      "label": "Tiền giữ chỗ Lincoln - a.Tín",
+      "bank": "VPB-PL",
+      "owner": "Nguyễn Trung Tín",
+      "source": "Vốn tự có · a.Tín",
+      "amount": 505400000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư dự án",
+      "label": "Tiền giữ chỗ Lincoln - c.Thảo",
+      "bank": "MBB",
+      "owner": "Đặng Thu Thảo",
+      "source": "Vốn tự có · c.Thảo",
+      "amount": 505400000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư dự án",
+      "label": "Lincoln A-29.07 - đợt 1.2 (50% HĐMB)",
+      "bank": "Vietinbank",
+      "owner": "Nguyễn Trung Tín",
+      "source": "Vay Vietinbank · a.Tín",
+      "amount": 11236500000,
+      "date": "2026-12-23",
+      "notes": "Vietinbank giải ngân 23/12/2026 thẳng cho CĐT Trung Thủy Lancaster; vốn vay, không phải tiền từ ngân quỹ"
+    },
+    {
+      "group": "Đầu tư dự án",
+      "label": "Lincoln A-28.07 - đợt 1.2 (50% HĐMB)",
+      "bank": "Vietinbank",
+      "owner": "Đặng Thu Thảo",
+      "source": "Vay Vietinbank · c.Thảo",
+      "amount": 11236500000,
+      "date": "2026-12-23",
+      "notes": "Vietinbank giải ngân 23/12/2026 thẳng cho CĐT Trung Thủy Lancaster; vốn vay, không phải tiền từ ngân quỹ"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T06:00:48.053Z",
+ "generatedAt": "2026-12-25T07:34:12.998Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1887,6 +1887,24 @@
      "label": "Event - Christmas",
      "payee": "ĐAKAO",
      "amount": 27075000
+    },
+    {
+     "date": "2026-12-24",
+     "source": "BIDV TC",
+     "cat": "opex",
+     "key": null,
+     "label": "Annual Health Check, PTI",
+     "payee": "BS GIA ĐÌNH",
+     "amount": 17171000
+    },
+    {
+     "date": "2026-12-24",
+     "source": "BIDV TC",
+     "cat": "interest",
+     "key": null,
+     "label": "Lãi vay BIDV định kỳ",
+     "payee": "BIDV",
+     "amount": 184626670
     }
    ],
    "personal": [
@@ -2053,7 +2071,7 @@
    ],
    "closing": {
     "odAvailable": 7465381925,
-    "asOf": "2026-12-24"
+    "asOf": "2026-12-25"
    }
   }
  }

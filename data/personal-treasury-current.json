@@ -24,7 +24,7 @@
     "totalPersonalDeposits": 86770733187,
     "totalPersonalLoans": 10780000000,
     "netPersonalTreasury": 75990733187,
-    "totalOutsideInvestments": 20000000000
+    "totalOutsideInvestments": 52473000000
   },
   "personalDeposits": [
     {
@@ -518,6 +518,66 @@
       "amount": 10000000000,
       "date": "2026-11-25",
       "notes": "Khoản vay theo dõi ở bảng Các HĐ vay đang hiệu lực"
+    },
+    {
+      "group": "Đầu tư Lincoln",
+      "label": "Căn A-29.07 - đợt 1.1 (20% HĐMB)",
+      "bank": "VPB-PL",
+      "owner": "Nguyễn Trung Tín",
+      "source": "Vốn tự có · a.Tín",
+      "amount": 4494600000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư Lincoln",
+      "label": "Căn A-28.07 - đợt 1.1 (20% HĐMB)",
+      "bank": "MBB",
+      "owner": "Đặng Thu Thảo",
+      "source": "Vốn tự có · c.Thảo",
+      "amount": 4494600000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư Lincoln",
+      "label": "Tiền giữ chỗ Lincoln - a.Tín",
+      "bank": "VPB-PL",
+      "owner": "Nguyễn Trung Tín",
+      "source": "Vốn tự có · a.Tín",
+      "amount": 505400000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư Lincoln",
+      "label": "Tiền giữ chỗ Lincoln - c.Thảo",
+      "bank": "MBB",
+      "owner": "Đặng Thu Thảo",
+      "source": "Vốn tự có · c.Thảo",
+      "amount": 505400000,
+      "date": "2026-12-18",
+      "notes": "Đợt nộp 10 tỷ ngày 18/12/2026, nguồn CCTG MBBank c.Thảo đáo hạn"
+    },
+    {
+      "group": "Đầu tư Lincoln",
+      "label": "Căn A-29.07 - đợt 1.2 (50% HĐMB)",
+      "bank": "Vietinbank",
+      "owner": "Nguyễn Trung Tín",
+      "source": "Vay Vietinbank · a.Tín",
+      "amount": 11236500000,
+      "date": "2026-12-23",
+      "notes": "Vietinbank giải ngân 23/12/2026 thẳng cho CĐT Trung Thủy Lancaster; vốn vay, không phải tiền từ ngân quỹ"
+    },
+    {
+      "group": "Đầu tư Lincoln",
+      "label": "Căn A-28.07 - đợt 1.2 (50% HĐMB)",
+      "bank": "Vietinbank",
+      "owner": "Đặng Thu Thảo",
+      "source": "Vay Vietinbank · c.Thảo",
+      "amount": 11236500000,
+      "date": "2026-12-23",
+      "notes": "Vietinbank giải ngân 23/12/2026 thẳng cho CĐT Trung Thủy Lancaster; vốn vay, không phải tiền từ ngân quỹ"
     }
   ]
 }

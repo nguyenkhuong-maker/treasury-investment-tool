@@ -2,7 +2,7 @@
   "asOf": "2026-12-23",
   "source": "Dashboard Treasury Balance · sheet Balance",
   "fx": 26300,
-  "total": 10114558,
+  "total": 9233264,
   "individuals": {
     "banks": [
       {
@@ -37,9 +37,9 @@
       }
     ],
     "pledged": 2103186,
-    "unpledged": 876842,
-    "total": 2980029,
-    "loans": 422745
+    "unpledged": -4452,
+    "total": 2098735,
+    "loans": 1304039
   },
   "entities": [
     {
@@ -121,32 +121,32 @@
     "ethQty": 3305
   },
   "runway": {
-    "cash": 10116833,
+    "cash": 9235539,
     "cases": [
       {
         "key": "actual",
         "label": "Thực tế · TB 3 tháng gần nhất",
         "burn": null,
-        "months": 27.74,
+        "months": 25.32,
         "actual": true
       },
       {
         "key": "350k",
         "label": "Kịch bản 350K/tháng",
         "burn": 350000,
-        "months": 28.91
+        "months": 26.39
       },
       {
         "key": "400k",
         "label": "Kịch bản 400K/tháng",
         "burn": 400000,
-        "months": 25.29
+        "months": 23.09
       },
       {
         "key": "600k",
         "label": "Kịch bản 600K/tháng",
         "burn": 600000,
-        "months": 16.86
+        "months": 15.39
       }
     ]
   },

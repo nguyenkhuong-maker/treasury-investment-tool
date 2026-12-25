@@ -17,7 +17,7 @@ export interface CreditCard {
   collateral: { type: string; account: string; amount: number } | null; contract: string | null; note: string;
 }
 /* Vay cá nhân (cầm cố sổ cá nhân) và khoản đầu tư ngoài ngân quỹ (không tính runway) — từ Dashboard-fix */
-export interface PersonalLoan { borrower: string; bank: string; code: string; principal: number; rate: number | null; disb: string | null; due: string | null; interest: number; collateral: string[]; notes: string }
+export interface PersonalLoan { borrower: string; bank: string; code: string; principal: number; rate: number | null; disb: string | null; due: string | null; interest: number; collateral: string[]; terms: string; notes: string }
 export interface OutsideInvestment { group: string; label: string; bank: string; owner: string; amount: number; date: string | null; source: string | null; notes: string }
 export interface CompanyDeposit { bank: string; code: string; principal: number; rate: number; open: string; due: string; settle: number; loans: string[] }
 export interface Wallet { grp: string; name: string; ent: string; chain: string; type: string; addr: string; st: number; btc: number; eth: number; oth: number; tot: number }
@@ -179,7 +179,7 @@ function mapPersonal(p: any) {
   PERSONAL_LOANS = (p.personalLoans || []).filter((l: any) => Number(l.principalOutstanding) > 0).map((l: any) => ({
     borrower: l.borrower, bank: l.bank, code: String(l.loanCode), principal: Number(l.principalOutstanding) || 0, rate: l.interestRate ?? null,
     disb: l.disbursementDate ?? null, due: l.maturityDate ?? null, interest: Number(l.interestPayable) || 0,
-    collateral: (l.collateralDepositCodes || []).map(String), notes: l.notes || '',
+    collateral: (l.collateralDepositCodes || []).map(String), terms: /%/.test(l.interestPayoutType || '') ? l.interestPayoutType : '', notes: l.notes || '',
   }));
   OUTSIDE_INVESTMENTS = (p.outsideInvestments || []).map((i: any) => ({
     group: i.group, label: i.label, bank: i.bank, owner: i.owner, amount: Number(i.amount) || 0, date: i.date ?? null, source: i.source ?? null, notes: i.notes || '',

@@ -48,19 +48,19 @@ export default function Personal() {
       </div>
 
       {(PERSONAL_LOANS.length > 0 || OUTSIDE_INVESTMENTS.length > 0) && <div className="grid lg:grid-cols-12 gap-4">
-        <Panel pad={false} className="lg:col-span-7" title="Vay cá nhân đang hiệu lực" sub="Cầm cố sổ tiết kiệm cá nhân · đã trừ vào ngân quỹ cá nhân ròng">
+        <Panel pad={false} className="lg:col-span-7" title="Vay cá nhân đang hiệu lực" sub="Đã trừ vào ngân quỹ cá nhân ròng">
           <div className="overflow-x-auto">
             <table className="w-full text-body border-collapse">
               <thead><tr><th className={th}>Người vay</th><th className={th}>Ngân hàng</th><th className={th + ' text-right'}>Dư nợ gốc</th><th className={th + ' text-right'}>Lãi suất</th><th className={th}>Giải ngân</th><th className={th}>Đáo hạn</th><th className={th + ' text-right'}>Lãi đến hạn</th><th className={th}>Sổ cầm cố</th></tr></thead>
               <tbody>
                 {PERSONAL_LOANS.map(l => (
                   <tr key={l.code} className="hover:bg-accent/40" title={l.notes}>
-                    <td className={td}>{l.borrower}</td><td className={td}>{l.bank}</td>
+                    <td className={td}>{l.borrower}{l.terms && <div className="mt-0.5 text-xs text-muted-foreground">{l.terms}</div>}</td><td className={td}>{l.bank}</td>
                     <td className={tn}>{nf(l.principal)}</td><td className={tn}>{pct(l.rate)}</td>
                     <td className={td + ' num text-muted-foreground'}>{dmy(l.disb)}</td>
                     <td className={td + ' num'}>{l.due ? dmy(l.due) : '–'}</td>
                     <td className={tn}>{nf(l.interest)}</td>
-                    <td className={td + ' num text-xs'}>{l.collateral.join(', ')}</td>
+                    <td className={td + ' num text-xs'}>{l.collateral.join(', ') || '–'}</td>
                   </tr>))}
                 {!PERSONAL_LOANS.length && <tr><td className={td + ' text-muted-foreground'} colSpan={8}>Không có khoản vay cá nhân</td></tr>}
               </tbody>

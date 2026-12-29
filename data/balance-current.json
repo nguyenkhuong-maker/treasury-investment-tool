@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "source": "Dashboard Treasury Balance · sheet Balance",
   "fx": 26300,
-  "total": 10249915,
+  "total": 10257976,
   "individuals": {
     "banks": [
       {
@@ -48,9 +48,9 @@
         {
           "bank": "BIDV",
           "depVnd": 9875411839,
-          "loanVnd": 28768261992,
+          "loanVnd": 31180155364,
           "depUsd": 92,
-          "net": -718267
+          "net": -809974
         },
         {
           "bank": "VietinBank",
@@ -81,7 +81,7 @@
           "net": -848535
         }
       ],
-      "net": -1566243
+      "net": -1657950
     },
     {
       "name": "Vixion",
@@ -113,42 +113,42 @@
   "osBank": 27548,
   "tokens": {
     "stable": 1610894,
-    "btc": 1587017,
-    "eth": 5141514,
-    "other": 451562,
-    "total": 8790987,
+    "btc": 1608377,
+    "eth": 5211870,
+    "other": 459614,
+    "total": 8890755,
     "btcQty": 32.8,
     "ethQty": 3305
   },
   "runway": {
-    "cash": 10252500,
+    "cash": 10260667,
     "cases": [
       {
         "key": "actual",
         "label": "Thực tế · TB 3 tháng gần nhất",
         "burn": null,
-        "months": 28.11,
+        "months": 28.14,
         "actual": true
       },
       {
         "key": "350k",
         "label": "Kịch bản 350K/tháng",
         "burn": 350000,
-        "months": 29.29
+        "months": 29.32
       },
       {
         "key": "400k",
         "label": "Kịch bản 400K/tháng",
         "burn": 400000,
-        "months": 25.63
+        "months": 25.65
       },
       {
         "key": "600k",
         "label": "Kịch bản 600K/tháng",
         "burn": 600000,
-        "months": 17.09
+        "months": 17.1
       }
     ]
   },
-  "generatedAt": "2026-12-28T06:00:53.001Z"
+  "generatedAt": "2026-12-29T06:00:49.011Z"
 }

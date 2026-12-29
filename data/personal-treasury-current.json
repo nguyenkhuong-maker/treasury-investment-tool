@@ -1,14 +1,14 @@
 {
   "meta": {
     "name": "Personal Treasury Current Snapshot",
-    "updatedAt": "2026-12-28T13:00:52+07:00",
-    "source": "Google Sheets live export 2026-12-28T06:00:02.880Z",
+    "updatedAt": "2026-12-29T13:00:48+07:00",
+    "source": "Google Sheets live export 2026-12-29T06:00:02.596Z",
     "hasHistory": false,
     "focusSection": "Bảng kê theo dõi các khoản tiền gửi tiết kiệm VND từ nguồn HOÁN ĐỔI USD STABLES SANG VND",
     "status": "updated_from_live_online_sheet",
     "liveSource": {
       "type": "google-sheets-live-export",
-      "generatedAt": "2026-12-28T06:00:02.880Z",
+      "generatedAt": "2026-12-29T06:00:02.596Z",
       "workbookIds": [
         "1ewsrDgPFLHq-lTJOTliQ4YK8VxT-LHySLLSRvanLC-8",
         "14FCjPpMo3jOtT_52pI0ea5hw_IBFe76JXwm5QSV4DaQ",
@@ -124,7 +124,8 @@
         "402005414934",
         "401005541941",
         "400005566559",
-        "402005625765"
+        "402005625765",
+        "405005871940"
       ],
       "collateralGroupName": "Cụm BIDV VLĐ — sổ cá nhân BIDV 817018585429 + tín chấp",
       "mappingNote": "Đang bảo đảm cho toàn bộ cụm vay vốn lưu động BIDV theo quyết định mapping mới; sổ 810004228033 đã được rút khỏi cụm này.",

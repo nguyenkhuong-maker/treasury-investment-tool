@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:00:53.225Z",
+ "generatedAt": "2026-12-29T06:00:49.187Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -1905,6 +1905,114 @@
      "label": "Lãi vay BIDV định kỳ",
      "payee": "BIDV",
      "amount": 184626670
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Stationery, mineral water, express delivery, phone charges",
+     "payee": "SAPUWA",
+     "amount": 3642574
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Stationery, mineral water, express delivery, phone charges",
+     "payee": "GIA PHÁT",
+     "amount": 522000
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Snack & Drinks",
+     "payee": "QUEEN FOOD",
+     "amount": 2273400
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Cleaning service",
+     "payee": "RENTOKIL",
+     "amount": 3330720
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Plants Fee",
+     "payee": "HOÀNG DUY",
+     "amount": 2592000
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Plants Fee",
+     "payee": "DNX",
+     "amount": 1134000
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Cleaning service",
+     "payee": "NOVOKING",
+     "amount": 6350400
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "opex",
+     "key": null,
+     "label": "Stationery, mineral water, express delivery, phone charges",
+     "payee": "GIA PHÁT",
+     "amount": 417600
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "salary",
+     "key": null,
+     "label": "Lương, BH, thuế TNCN",
+     "payee": "Vihali",
+     "amount": 2391630678
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "salary",
+     "key": null,
+     "label": "Lương, BH, thuế TNCN",
+     "payee": "Vihali",
+     "amount": 154664612
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "salary",
+     "key": null,
+     "label": "Lương, BH, thuế TNCN",
+     "payee": "Vihali",
+     "amount": 84823935
+    },
+    {
+     "date": "2026-12-28",
+     "source": "BIDV VLD",
+     "cat": "salary",
+     "key": null,
+     "label": "Lương, BH, thuế TNCN",
+     "payee": "Vihali",
+     "amount": 173687105
     }
    ],
    "personal": [
@@ -2067,11 +2175,75 @@
      "entity": "Dopa JSC",
      "payee": "CÔNG TY CỔ PHẦN MẮT BÃO",
      "amount": 1021840
+    },
+    {
+     "date": "2026-12-23",
+     "cat": "opex-ba",
+     "label": "Điều tiền Beyond Atoms theo KHNQ",
+     "entity": "Beyond Atoms",
+     "payee": "Beyond Atoms",
+     "amount": 250000000
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "Chi phí khác",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 30000000
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "CONTINGENCY",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 278600
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "Digital Art Software",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 1520506
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "Office Equipment",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 4596431
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "Chi phí khác",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 6000000
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "Other expenses ( bank fee, fomopay fee...)",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 1100000
+    },
+    {
+     "date": "2026-12-28",
+     "cat": "opex-dopa",
+     "label": "Chi phí khác",
+     "entity": "Dopa JSC",
+     "payee": "Ẩn tên",
+     "amount": 75912712
     }
    ],
    "closing": {
     "odAvailable": 7465381925,
-    "asOf": "2026-12-28"
+    "asOf": "2026-12-29"
    }
   }
  }

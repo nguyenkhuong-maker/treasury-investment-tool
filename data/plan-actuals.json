@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T06:00:49.187Z",
+ "generatedAt": "2026-12-30T06:00:54.879Z",
  "note": "Thực chi theo tháng dương lịch, tên cá nhân đã ẩn",
  "months": {
   "2026-10": {
@@ -2013,6 +2013,15 @@
      "label": "Lương, BH, thuế TNCN",
      "payee": "Vihali",
      "amount": 173687105
+    },
+    {
+     "date": "2026-12-29",
+     "source": "BIDV VTC",
+     "cat": "opex",
+     "key": null,
+     "label": "Office Equipment",
+     "payee": "GREEN LEAF",
+     "amount": 12400000
     }
    ],
    "personal": [
@@ -2239,11 +2248,19 @@
      "entity": "Dopa JSC",
      "payee": "Ẩn tên",
      "amount": 75912712
+    },
+    {
+     "date": "2026-12-30",
+     "cat": "staff-dopa",
+     "label": "Lương nhân viên DOPA",
+     "entity": "Dopa JSC",
+     "payee": "DOPA",
+     "amount": 1080956300
     }
    ],
    "closing": {
     "odAvailable": 7465381925,
-    "asOf": "2026-12-29"
+    "asOf": "2026-12-30"
    }
   }
  }
